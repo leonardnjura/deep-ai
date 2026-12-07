@@ -7,7 +7,8 @@
         <version>1.0.0</version>
         <build>1</build>
         <critical>F</critical>
-        <url-android><![CDATA[https://play.google.com/store/apps/details?id=com.codesandme.shopos]]></url-android>
+        <url-android><![CDATA[https://www.dropbox.com/scl/fi/09ajqf1c7w6ak9xkplk9k/sp-app-release-v1.3.0-108-universal.apk?rlkey=4c99mee2h7jwar40ofcg0yudb&st=eag3lobw&dl=1]]></url-android>
+        <url-android-GOOGLE><![CDATA[https://play.google.com/store/apps/details?id=com.codesandme.shopos]]></url-android-GOOGLE>
         <url-windows><![CDATA[https://www.dropbox.com/scl/fi/f8av2cge6k962s9f10qjg/ShoposSetup-v1.0.9.29.exe?rlkey=zotg2q4vrm5c327u7cfypirjf&st=xh2uzdvo&dl=1]]></url-windows>
         <url-linux></url-linux>
         <url-macos></url-macos>
@@ -19,8 +20,9 @@
         <version>1.3.0</version>
         <build>97</build>
         <critical>F</critical>
-        <url-android><![CDATA[https://play.google.com/store/apps/details?id=com.codesandme.shopos]]></url-android>
-        <url-windows><![CDATA[https://www.dropbox.com/scl/fi/ff5b7ltbjq7j0vky5ff2e/ShoposSetup-v1.3.0.97.exe?rlkey=2cirqjfamfj4iiqaga3dycxsx&st=6lweww8f&dl=1]]></url-windows>
+        <url-android><![CDATA[https://www.dropbox.com/scl/fi/09ajqf1c7w6ak9xkplk9k/sp-app-release-v1.3.0-108-universal.apk?rlkey=4c99mee2h7jwar40ofcg0yudb&st=eag3lobw&dl=1]]></url-android>
+        <url-android-GOOGLE><![CDATA[https://play.google.com/store/apps/details?id=com.codesandme.shopos]]></url-android-GOOGLE>
+        <url-windows><![CDATA[https://www.dropbox.com/scl/fi/o3og4c5y543l2igkdoinh/ShoposSetup-v1.3.0.108.exe?rlkey=dpu7f6jwodu02ozzqrlyxnhis&st=d20yrctx&dl=1]]></url-windows>
         <url-linux></url-linux>
         <url-macos></url-macos>
         <manual><![CDATA[https://medium.com/@codesandme_8877/shopos-49197a9af241]]></manual>
